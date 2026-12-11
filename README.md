@@ -96,7 +96,3 @@ Evaluated on the held-out, **clean** test split (1,392 anomaly-overlapping windo
 - Evaluated on a single NAB series with a single model architecture.
 - The threshold is computed from the (poisoned) validation split, which assumes the attacker influences it.
 - The surrogate is the clean baseline, so transferability to other architectures is not tested.
-
-## License
-
-Add your license here (e.g., MIT).
